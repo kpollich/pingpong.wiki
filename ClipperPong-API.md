@@ -81,39 +81,41 @@ Sample Data:
 {
   "data": [
     {
+      "id": "1",
+      "type": "matches",
+      "links": {
+        "self": "http://clipperpong.xyz/api/matches/1"
+      },
+      "attributes": {
+        "player1-id": 2,
+        "player2-id": 3
+      },
+      "relationships": {
+        "games": {
+          "links": {
+            "self": "http://clipperpong.xyz/api/matches/1/relationships/games",
+            "related": "http://clipperpong.xyz/api/matches/1/games"
+          }
+        }
+      }
+    },
+    {
       "id": "2",
-      "type": "players",
+      "type": "matches",
       "links": {
-        "self": "http://clipperpong.xyz/api/players/2"
+        "self": "http://clipperpong.xyz/api/matches/2"
       },
       "attributes": {
-        "name": "John",
-        "wins": 1,
-        "losses": 0
-      }
-    },
-    {
-      "id": "4",
-      "type": "players",
-      "links": {
-        "self": "http://clipperpong.xyz/api/players/4"
+        "player1-id": 4,
+        "player2-id": 3
       },
-      "attributes": {
-        "name": "Jane",
-        "wins": 1,
-        "losses": 0
-      }
-    },
-    {
-      "id": "3",
-      "type": "players",
-      "links": {
-        "self": "http://clipperpong.xyz/api/players/3"
-      },
-      "attributes": {
-        "name": "Tim",
-        "wins": 0,
-        "losses": 2
+      "relationships": {
+        "games": {
+          "links": {
+            "self": "http://clipperpong.xyz/api/matches/2/relationships/games",
+            "related": "http://clipperpong.xyz/api/matches/2/games"
+          }
+        }
       }
     }
   ]
