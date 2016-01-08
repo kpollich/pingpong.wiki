@@ -21,7 +21,7 @@ JSON API uses standard HTTP status codes. See [Fetching Data](http://jsonapi.org
 All client requests require authentication. Authentication is performed via HTTP Basic authentication using a ClipperPong username and password.
 
 ```sh
-$ curl -H "Authorization: Basic YOUR-CREDENTIALS" http://api.localflavor.com/api/matches
+$ curl -H "Authorization: Basic YOUR-CREDENTIALS" http://clipperpong.xyz/api/matches
 ```
 
 ## Resources
